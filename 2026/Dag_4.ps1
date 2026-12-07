@@ -1,5 +1,5 @@
 clear
-$input=Get-Content ./puzzel4.txt
+$input=Get-Content ./2026/puzzel4.txt
 
 
 

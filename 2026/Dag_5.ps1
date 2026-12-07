@@ -80,7 +80,5 @@ while ($foundlastround.count -ne 0) {
 
         }
     }
-    Write-Host ('Round: {0,6} Gevonden:{1,6} Totaal:{2,9}' -f $ronde, $foundlastround.count, $sum)
+    Write-Host ('Round: {0,6} Gevonden:{1,6} Totaal:{2,9}   (tijd: {3,6})' -f $ronde, $foundlastround.count, $sum, $((([DateTime]::Now - $start).TotalSeconds)))
 }
-Write-Host "Antwoord 2: $sum    (seconden: $((([DateTime]::Now - $start).TotalSeconds)))"
-
